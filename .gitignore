@@ -11,3 +11,4 @@ gdb/*
 *.zip
 *.sde
 .vscode/settings.json
+outputs/*
