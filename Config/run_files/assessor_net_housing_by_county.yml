@@ -1,7 +1,7 @@
 
 dataset:
   layer_params:
-    title: Annual_Housing_Development_Estimates_by_County2
+    title: Annual_Housing_Development_Estimates_by_County
     tags: portal, housing
     allow_edits: False
     groups: PSRC Data Portal Content;hub- Housing

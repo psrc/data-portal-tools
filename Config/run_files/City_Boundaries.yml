@@ -22,6 +22,8 @@ dataset:
         VISION 2050 regional geography classifications were added to the dataset in
         2020.  <br/>
         UPDATE HISTORY: </br>
+        2026-11-30: Updated to reflect recent annexations to Carnation and Duvall </br>
+        2026-07-02: Annexation update for Lake Stevens and Lynnwood </br>
         2025-06-30: Updated the name of "Sea Tac" to "SeaTac" (without the space) </br>
         2025-09-05: Annexation update for Monroe and Mukilteo </br>
         2025-12-10: Small piece of land annexed from Bellevue to Kirkland'
@@ -47,7 +49,7 @@ dataset:
       summary_footer: ''
       supplemental_info: ''
       summary_addendum: ''
-      time_period: '2025'
+      time_period: '2026'
       update_cadence: Quarterly
     share_level: everyone
     snippet: null
