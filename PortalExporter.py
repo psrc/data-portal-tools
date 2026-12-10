@@ -752,7 +752,9 @@ class PortalResource(object):
 			out_str = '' if str == 'nan' else str
 			out_str = '' if out_str is None else out_str
 			# url_pattern regex cribbed from guillaumepiot's gist at https://gist.github.com/guillaumepiot/4539986
-			url_pattern =  re.compile(r"(?i)((https?):((//)|(\\\\))+[\w\d:#@%/;$()~_?\+-=\\\.&]+[^\.\s])", re.MULTILINE|re.UNICODE)
+			# The lookbehind skips URLs that are already inside an href="..." attribute or are the
+			# text of an existing <a> tag, so hand-written links in the YAML aren't wrapped a second time.
+			url_pattern =  re.compile(r"(?i)(?<![\"'>=])((https?):((//)|(\\\\))+[\w\d:#@%/;$()~_?\+-=\\\.&]+[^\.\s\"'<>])", re.MULTILINE|re.UNICODE)
 			out_str = url_pattern.sub(r'<a href="\1" target="_blank">\1</a>', out_str)
 			mailto_pattern = re.compile(r"([\w\-\.]+@(\w[\w\-]+\.)+[\w\-]+)", re.MULTILINE|re.UNICODE)
 			out_str = mailto_pattern.sub(r'<a href="mailto:\1">\1</a>', out_str)

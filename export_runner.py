@@ -89,8 +89,8 @@ for f in run_files:
 	#if r'Regional_Growth_Centers' in f:
 	# if (f.lower() == 'city_boundaries.yml')
 	fl = f.lower()
-	# if (fl == 'city_boundaries.yml'):
-	if fl.startswith('assessor_net_housing_by_') and not fl.endswith('_staged.yml'):
+	if (fl == 'regional_growth_centers.yml'):
+	# if fl.startswith('assessor_net_housing_by_county') and not fl.endswith('_staged.yml'):
 		print(f"exporting {f}")
 		f_path = './Config/run_files/' + f
 		with open(f_path) as file:
